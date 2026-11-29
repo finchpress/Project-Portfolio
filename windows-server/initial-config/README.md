@@ -2,6 +2,8 @@
 
 The initial configuration of a Windows Server virtual machine and 2 Windows 11 host virtual machines were created and networked through Proxmox.
 
+![alt text](2026-11-29_15-41.png)
+
 The following roles and features were installed and configured on the Windows Server VM:
 
 - AD DS
