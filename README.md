@@ -14,6 +14,7 @@ This is a collection of projects I have worked on for my personal professional d
 ## Planned Projects
 - Security Lab
     - [Continuous] Create and Triage Security Events
+        - Configure Aversary Emulator (Caldera)
     - Complete CTF challenges
     - Integrate Cloud Environment
 - Windows Server
