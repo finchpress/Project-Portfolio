@@ -10,6 +10,7 @@ The following roles and features were installed and configured on the Windows Se
 - DNS Server
 - DHCP Server
 - File Server
+- Print Services
 
 Windows Server was configured with a static IP as a domain controller through AD DS. Once configured as the domain controller, the Windows Server VM was also configured as a DNS server with DNS forwarding set to the network gateway.
 

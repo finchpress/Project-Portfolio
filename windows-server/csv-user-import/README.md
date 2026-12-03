@@ -1,4 +1,4 @@
-## Import Users from CSV * WORK IN PROGRESS *
+# Import Users from CSV * WORK IN PROGRESS *
 
 This is a script designed to complete the following tasks:
 

@@ -1,4 +1,4 @@
-## File Share Configuration
+# File Share Configuration
 
 File shares were configured through Windows Server by creating a shared folder and applying permissions through Global Security Groups:
 
