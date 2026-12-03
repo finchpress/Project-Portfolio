@@ -19,4 +19,4 @@ This is a collection of projects I have worked on for my personal professional d
 - Windows Server
     - GPO Based Resource Availability
     - GPO Based Computer Configuration
-    - Entra Student Integration
+    - Entra Integration Using Education License
